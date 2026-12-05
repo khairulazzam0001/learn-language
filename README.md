@@ -21,6 +21,8 @@ Next.js 16 (App Router) · React 19 · Tailwind CSS 4 · SQLite (`node:sqlite`, 
 
 Butuh **Node.js 22.13+** (disarankan 24).
 
+Di Windows cukup klik dua kali **`jalankan-server.bat`**. Panduan lengkap untuk pengguna ada di [PANDUAN-MENJALANKAN-SERVER.md](PANDUAN-MENJALANKAN-SERVER.md).
+
 ```bash
 npm install
 cp .env.example .env.local   # lalu isi nilainya
